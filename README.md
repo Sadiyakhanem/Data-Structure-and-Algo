@@ -24,6 +24,7 @@
 | [0502-ipo](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0621-task-scheduler) |
 | [0778-swim-in-rising-water](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0778-swim-in-rising-water) |
+| [0860-lemonade-change](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0994-rotting-oranges) |
@@ -63,6 +64,7 @@
 | [0502-ipo](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0767-reorganize-string) |
+| [0860-lemonade-change](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0860-lemonade-change) |
 ## Prefix Sum
 |  |
 | ------- |
