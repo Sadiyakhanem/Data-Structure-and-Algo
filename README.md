@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0039-combination-sum) |
+| [0055-jump-game](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0074-search-a-2d-matrix) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -44,6 +45,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -60,6 +62,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0410-split-array-largest-sum](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0455-assign-cookies) |
