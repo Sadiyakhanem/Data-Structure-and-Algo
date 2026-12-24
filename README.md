@@ -31,6 +31,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Binary Search
 |  |
 | ------- |
@@ -74,6 +75,7 @@
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0410-split-array-largest-sum) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Matrix
 |  |
 | ------- |
@@ -170,6 +172,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Sadiyakhanem/Data-Structure-and-Algo/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Recursion
 |  |
 | ------- |
