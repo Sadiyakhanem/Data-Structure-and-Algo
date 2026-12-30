@@ -1,7 +1,18 @@
 class Solution {
     public int climbStairs(int n) {
-        HashMap<Integer,Integer> dp = new HashMap<>();
-        return solve(0,n,dp);
+      //  HashMap<Integer,Integer> dp = new HashMap<>();
+        int[] dp = new int[n+2];
+        dp[n]=1;
+        dp[n+1]=0;
+        for(int i=n-1;i>=0;i--)
+        {
+            dp[i]=dp[i+1]+dp[i+2];
+
+        }
+        return dp[0];
+
+
+       // return solve(0,n,dp);
     }
     public int solve(int i,int n, HashMap<Integer,Integer> dp)
     {
